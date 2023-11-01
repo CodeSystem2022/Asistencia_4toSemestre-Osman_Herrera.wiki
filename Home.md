@@ -1,5 +1,6 @@
-                                                             BIENVENIDOS A NUESTRA "WIKI"
-![repository-open-graph-template](https://user-images.githubusercontent.com/111594677/232668817-8e98b10a-384f-4730-a592-ff342a4272ca.png)
+                                                       ¡BIENVENIDOS A LA "WIKI" DE MIS ASISTENCIAS!
+![](https://github.com/CodeSystem2022/Asistencia_4toSemestre-Osman_Herrera/blob/main/Fondo_UTN.jpg)
+
 ## Lenguajes:
 
 <div style="overflow-x: auto; overflow-y: hidden;">
